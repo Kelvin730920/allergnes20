@@ -1,0 +1,28 @@
+// 過敏原成分數據
+const allergens = [
+    { name: "Alpha-Isomethyl Ionone (α-異甲基紫羅蘭酮)", cas: "127-51-5" },
+    { name: "Amyl Cinnamal (戊基肉桂醛)", cas: "122-40-7" },
+    { name: "Amylcinnamyl Alcohol (戊基肉桂醇)", cas: "101-85-9" },
+    { name: "Anise Alcohol (茴香醇)", cas: "105-13-5" },
+    { name: "Benzyl Alcohol (苯甲醇)", cas: "100-51-6" },
+    { name: "Benzyl Benzoate (苯甲酸苄酯)", cas: "120-51-4" },
+    { name: "Benzyl Cinnamate (肉桂酸苄酯)", cas: "103-41-3" },
+    { name: "Benzyl Salicylate (水楊酸苄酯)", cas: "118-58-1" },
+    { name: "Cinnamal (肉桂醛)", cas: "104-55-2" },
+    { name: "Cinnamyl Alcohol (肉桂醇)", cas: "104-54-1" },
+    { name: "Citral (檸檬醛)", cas: "5392-40-5" },
+    { name: "Citronellol (香茅醇)", cas: "106-22-9" },
+    { name: "Coumarin (香豆素)", cas: "91-64-5" },
+    { name: "Eugenol (丁香酚)", cas: "97-53-0" },
+    { name: "Evernia Furfuracea Extract (橡苔萃取)", cas: "90028-68-5" },
+    { name: "Evernia Prunastri Extract (樹苔萃取)", cas: "90028-67-4" },
+    { name: "Farnesol (法呢醇)", cas: "4602-84-0" },
+    { name: "Geraniol (香葉醇)", cas: "106-24-1" },
+    { name: "Hexyl Cinnamal (己基肉桂醛)", cas: "101-86-0" },
+    { name: "Hydroxycitronnellal (羥基香茅醛)", cas: "107-75-5" },
+    { name: "Isoeugenol (異丁香酚)", cas: "97-54-1" },
+    { name: "Limonene (檸檬烯)", cas: "5989-27-5" },
+    { name: "Linalool (芳樟醇)", cas: "78-70-6" },
+    { name: "Methyl 2-Octynoate (2-辛炔酸甲酯)", cas: "111-12-6" },
+    { name: "Butylphenyl Methylpropional (丁苯基甲基丙醛)", cas: "80-54-6" }
+];

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCENTAR 香精過敏原標示計算器</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SCENTAR 香精過敏原標示計算器</h1>
+        </header>
+
+        <main>
+            <!-- 產品型態選擇 -->
+            <section class="form-section">
+                <label for="productType">產品型態：</label>
+                <select id="productType">
+                    <option value="leave-on">駐留型(香水、乳液、體香清潔、防曬等)</option>
+                    <option value="rinse-off">沖洗型(洗髮精、沐浴乳、洗面乳等)</option>
+                </select>
+            </section>
+
+            <!-- 支數選擇 -->
+            <section class="form-section">
+                <label>支數：</label>
+                <div class="btn-group">
+                    <button class="support-btn active" data-support="1">1支香精</button>
+                    <button class="support-btn" data-support="2">2支香精</button>
+                    <button class="support-btn" data-support="3">3支香精</button>
+                </div>
+            </section>
+
+            <!-- 香精濃度輸入 -->
+            <section class="form-section">
+                <label for="concentration">香精在產品中的添加濃度（%）：</label>
+                <input type="number" id="concentration" step="0.01" min="0" max="100" value="1.0">
+            </section>
+
+            <!-- 過敏原成分表格 -->
+            <section class="table-section">
+                <h2>過敏原成分列表</h2>
+                <div class="table-wrapper">
+                    <table id="allergenTable">
+                        <thead>
+                            <tr>
+                                <th>成分名稱</th>
+                                <th>CAS No.</th>
+                                <th>含量（%）</th>
+                                <th>總成品濃度（%）</th>
+                                <th>是否需標示</th>
+                            </tr>
+                        </thead>
+                        <tbody id="allergenTableBody">
+                            <!-- 動態生成 -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 分析按鈕 -->
+            <section class="action-section">
+                <button id="analyzeBtn" class="primary-btn">分析是否需標示</button>
+            </section>
+
+            <!-- 需標示項目 -->
+            <section class="result-section" id="resultSection" style="display: none;">
+                <h2>需標示項目</h2>
+                <div id="resultContent" class="result-content"></div>
+                <button id="copyBtn" class="secondary-btn">複製標示項目</button>
+            </section>
+
+            <!-- 香精各權比計算 -->
+            <section class="ratio-section">
+                <h2>香精各權比計算</h2>
+                <div class="ratio-inputs" id="ratioInputs">
+                    <div class="ratio-item">
+                        <label>香精A名稱：</label>
+                        <input type="text" class="ratio-name" data-index="0" placeholder="香精A">
+                        <label>比例：</label>
+                        <input type="number" class="ratio-value" data-index="0" step="0.01" min="0" value="100">
+                        <span>%</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 產品名稱 -->
+            <section class="form-section">
+                <label for="productName">產品名稱：</label>
+                <input type="text" id="productName" placeholder="請輸入產品名稱">
+            </section>
+
+            <!-- 下載報告按鈕 -->
+            <section class="action-section">
+                <button id="downloadBtn" class="primary-btn">下載報告</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2024 SCENTAR 香精過敏原標示計算器</p>
+        </footer>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
